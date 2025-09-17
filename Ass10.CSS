@@ -1,0 +1,166 @@
+.img1 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can1\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+}
+
+.img2 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can2\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.img3 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can3\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.img4 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can4\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.img5 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can5\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.img6 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can6\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.img7 {
+    width: 150px;
+    height: 200px;
+    background-image: url(./images/can7\ \(2\).JPG);
+    display: flex;
+    align-items: start;
+    background-position: center;
+    color: white;
+    padding: 10px 0px 0px 10px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px black;
+    cursor: pointer;
+    background-size: cover;
+
+}
+
+.image {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+
+}
+
+.bot {
+    background-color: #7731D8;
+    color: white;
+    opacity: 85%;
+    border: 0;
+    width: 120px;
+    height: 30px;
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    
+    
+}
+
+.small {
+    font-size: small;
+}
+
+.one {
+    font-size: 50px;
+    font-weight: 100;
+    margin: 0;
+}
+
+.des {
+    font-size: 60px;
+    font-weight: 120;
+}
+
+.nam {
+    background-clip: text;
+    background-image: linear-gradient(90deg, blue, purple);
+    -webkit-text-fill-color: transparent;
+}
+
+
+.bot:hover {
+    background-color: purple;
+    color: white;
+    box-shadow: 10px 10px 10px black;
+}

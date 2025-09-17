@@ -1,0 +1,73 @@
+/* p {
+    color: green;
+} */
+
+#Element{
+    color: yellow;
+}
+
+.container{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin: 50px 30px 20px 10px;
+    padding: 20px 10px 5px 2px;
+    border: 8px solid red;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 30px;
+    border-top: solid red ;
+    border-right: 5px dashed blue;
+    border-bottom: 5px dotted orange;
+    border-left: 5px solid grey;
+
+}
+
+.inner-div {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-width: 5px;
+    border-style: solid;
+    border-color: white;
+    border-radius: 50px;
+}
+
+.box-image {
+    width: 300px;
+    height: 500px;
+    border-radius: 18px;
+    margin: 10px 5px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center; */
+    background-color: rgb(0,0,0, 0.5);
+    background-blend-mode: overlay;
+}
+
+.image1 {
+    background-image: url(./images/Whisk_c739a28f9b.jpg);
+}
+
+.image2 {
+    background-image: url(./images/Whisk_tfkzjjlmjy.jpg);
+}
+
+.image3 {
+    background-image: url(./images/bird-7751561_1280.jpg);
+}
+
+.gradient {
+    width: 100%;
+    height: 90vh;
+    background: linear-gradient( 360deg, red, blue, green,indigo);
+}
+
+.welcome {
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(to right, indigo, green, red, yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

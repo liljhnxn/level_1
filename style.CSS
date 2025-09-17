@@ -1,0 +1,41 @@
+.box1 {
+    width: 400px;
+    height: 30px;
+    background-color: rgb(13, 1, 1);
+    border: solid;
+    border-radius: 50px;
+    border-color: white;
+    border-style: double;
+    margin: 20px 20px 20px 5px;
+}
+
+.inner-div {
+    border: solid;
+    width: 5px;
+    height: 20px;
+    margin-top: 10px;
+}
+
+.box2 {
+    width: 400px;
+    height: 400px;
+    border: solid;
+    border-radius: 20px;
+    border-style: double;
+    background-color: black;
+    
+}
+
+.box3 {
+    border: solid;
+    margin-top: 410px;
+    height: 150px;
+    width: 400px;
+    margin-left: 8px;
+    border-radius: 20px;
+    border-style: solid;
+    background-color: black;
+    
+
+}
+

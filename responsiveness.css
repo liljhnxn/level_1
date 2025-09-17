@@ -1,0 +1,257 @@
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 100%;
+    height: 50vh;
+    background-color: black;
+}
+
+.card {
+    width: 30vw;
+    height: 50vh;
+    border-radius: 10px;
+}
+
+.cards {
+    display: grid;
+    /* justify-content: center; */
+    gap: 15px;
+    margin-top: 40px;
+    justify-self: center;
+
+}
+
+.card1 {
+    background-color: violet;
+}
+.card2 {
+    background-color: blue;
+}
+.card3 {
+    background-color: orange;
+}
+.card4 {
+    background-color: magenta;
+}
+.card5 {
+    background-color: black;
+}
+.card6 {
+    background-color: brown;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    align-items: center;
+    max-width: 100%;       
+    margin: 0;
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    background-color: white;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: grey;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo {
+    display: none;
+}
+.right {
+    display: flex;
+    gap: 15px;
+    font-weight: bold;
+}
+.right button:first-child {
+    border: none;
+    color: #0066F5;
+    padding: 10px 8px;
+    font-weight: bold;
+    background-color: white;
+    cursor: pointer;
+
+
+}
+.right button:last-child {
+    border: none;
+    background-color: #0066F5;
+    color: white;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+.menu {
+    display: none;
+}
+.menu-container {
+    display: none;
+}
+
+.blue-container {
+    width: 100%;
+    height: 80vh;
+    background-color: #0066F5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: none;
+}
+
+.first-three span {
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    animation: flows 3s forwards ease;
+    visibility: hidden;
+}
+.first-three span:nth-child(1) {
+    animation: flows 0.5 ease forwards;
+    visibility: hidden;
+}
+.first-three span:nth-child(2) {
+    animation: flows 0.5 ease forwards 0,5s;
+    visibility: hidden;
+}
+.first-three span:nth-child(3) {
+    animation: flows 0.5 ease forwards 1s;
+    visibility: hidden;
+}
+
+.other-links span {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 20px;
+    color: #80B3FA;
+    animation: flows 1s forwards ease 1s;
+    visibility: hidden;
+}
+.other-links span:nth-child(1) {
+    animation: flows 0.5s ease forwards 2s;
+}
+.other-links span:nth-child(2) {
+    animation: flows 0.5s ease forwards 2.5s;
+}
+.other-links span:nth-child(3) {
+    animation: flows 0.5s ease forwards 3s;
+}
+.other-links span:nth-child(4) {
+    animation: flows 0.5s ease forwards 3.5s;
+}
+
+.other-links {
+    margin-top: 40px;
+}
+
+.menu-container:hover .blue-container {
+    display: block;
+}
+/* img {
+    display: flex;
+    justify-content: end;
+} */
+.x {
+    display: flex;
+    justify-content: end;
+    margin-right: 30px;
+}
+.x:hover .blue-container {
+    display: none;
+}
+
+
+
+
+@keyframes flows {
+    from {
+        transform: translateY(20px);
+    }
+    to {
+        transform: translateY(0);
+        visibility: visible;
+    }
+    
+    
+}
+
+
+/* phone */
+@media (max-width: 480px) {
+    .container {
+        background-color: red;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        width: 80vw;
+    }
+}
+
+/* tablet */
+@media (min-width: 481px) and
+(max-width: 1023px) {
+    .container {
+        background-color: indigo;
+    }
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+    .card {
+        width: 40vw;
+    }
+
+}
+
+/* laptop */
+@media (min-width: 1024px)  and 
+(max-width: 1440px){
+    .container{
+        background-color: indianred;
+    }
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    
+}
+
+/* desktop */
+@media (min-width: 1441px) {
+    .container {
+        background-color: aquamarine;
+    }
+    .cards {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 980px) {
+        .left, .right{
+            display: none;
+        }
+        .logo {
+            display: block;
+        }
+        .menu {
+            display: block;
+        }
+        .menu-container {
+            display: block;
+        }
+}

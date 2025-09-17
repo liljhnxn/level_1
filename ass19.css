@@ -1,0 +1,329 @@
+body {
+    width: 100vw;
+    height: 180vh;
+    background-color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    height: 30%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.img {
+    width: 70%;
+    display: flex;
+    color: #6624CE;
+    gap: 5px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card1 {
+    width: 70%;
+    height: 40px;
+    display: flex;
+    /* background-color: #060F21; */
+}
+
+.black {
+    width: 35%;
+    height: 100%;
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    animation: falls 0.5s forwards 2.5s;
+    visibility: hidden;
+}
+
+.black h3 {
+    font-weight: 1000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.black span {
+    font-size: 15px;
+    font-weight: 10;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+.red {
+    width: 65%;
+    height: 100%;
+    color: white;
+    background-color: #EA417D;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    animation: falls 0.5s forwards 2s;
+    visibility: hidden;
+}
+
+.card2 {
+    width: 70%;
+    height: 150px;
+    display: flex;
+    animation: falls 0.3s forwards 1.3s;
+    visibility: hidden;
+    
+}
+.card2 small {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.firstcard {
+    width: 30%;
+    background-color: #F16818;
+    padding: 0 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    animation: falls 0.3s forwards 1.5s;
+    visibility: hidden;
+}
+
+.firstcard small {
+    margin-top: 35px;
+}
+
+.secondcard {
+    width: 70%;
+    height: 100%;
+ 
+}
+.sec {
+    background-color: #FFE201;
+    height: 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: falls 0.3s forwards 2s;
+    visibility: hidden;
+}
+
+.jun {
+    background-color: #6624CE;
+    height: 70%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: falls 0.3s forwards 1s;
+    visibility: hidden;
+}
+
+.card3 {
+    width: 70%;
+    height: 80px;
+    background-color: #00886C;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    animation: falls 0.3s forwards 0.5s;
+    visibility: hidden;
+}
+
+.card3 h1 {
+    padding: 0 20px;
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card3 small {
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card4 {
+    width: 70%;
+    height: 120px;
+    background-color: #0089FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    animation: falls 0.5s forwards;
+    visibility: hidden;
+}
+
+.card4 h1 {
+    padding: 0 20px;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card4 small {
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes falls {
+    0% {
+        transform: translateY(-600px);
+    }
+    100% {
+        transform: translateY(1);
+        visibility: visible;
+    }
+    
+}
+.among {
+    display: flex;
+    justify-self: center;
+    margin-right: 560px;
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 100px;
+}
+.containerr {
+    height: 50%;
+    width: 70%;
+    /* background-color: grey; */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 350px;
+
+}
+
+.words {
+    display: flex;
+    flex-direction: column;
+    /* gap: 15px; */
+    height: 70%;
+    position: absolute;
+    margin-left: -100px;
+}
+.words span {
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.trans {
+    width: 70%;
+    height: 68%;
+    border: 4px solid black;
+    margin-top: 35px;
+    border-right: 0;
+    border-top: 0;
+    border-bottom: 0;
+    position: relative;
+}
+
+.chart {
+    height: 40px;
+    position: relative;
+    left: 0;
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    justify-content: right;
+}
+
+.chart1 {
+    width: 120%;
+    background-color: #2699F9; 
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 0.5s;
+    visibility: hidden;
+    transform-origin: left;
+}
+.chart2 {
+    width: 115%;
+    background-color: #A2D2FF;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 1s;
+    visibility: hidden;
+    transform-origin: left;
+} 
+
+.chart3 {
+    width: 70%;
+    background-color: #F27C3A;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 1.5s;
+    visibility: hidden;
+    transform-origin: left;
+
+
+}
+.chart4 {
+    width: 70%;
+    background-color: #7C42D5;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 2s;
+    visibility: hidden;
+    transform-origin: left;
+}
+.chart5 {
+    width: 30%;
+    background-color: #FBAF26;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 2.5s;
+    visibility: hidden;
+    transform-origin: left;
+    
+}
+.chart6 {
+    width: 15%;
+    background-color: #259782;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 3s;
+    visibility: hidden;
+    transform-origin: left;
+}
+.chart7 {
+    width: 10%;
+    background-color: #ED5A90;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    animation: slides 3s forwards 3.5s;
+    visibility: hidden;
+    transform-origin: left;
+}
+
+.chart8 {
+    width: 5%;
+    background-color: #071227;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    visibility: hidden;
+    animation: slides 3s forwards 4s;
+    transform-origin: left;
+}
+
+.chart h1 {
+    margin-right: -70px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes slides {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+        visibility: visible;
+    }
+    
+}
+
+

@@ -1,0 +1,214 @@
+body {
+    max-width: 100%;
+    overflow: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: 50px;
+    padding: 20px 15px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    
+
+}
+
+span {
+    display: flex;
+    
+    
+}
+
+.word {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.sign {
+    width:60px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.free {
+    width: 180px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 8px 15px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0C1825;
+}
+
+img {
+    cursor: pointer;
+}
+
+.hover1 {
+    position: relative;
+
+}
+
+
+
+
+/* .first {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 5px;
+    width: 100%;
+    height: 50px;
+    border: 1px solid gray;
+    justify-content: space-around;
+
+} */
+
+.pig {
+    display: flex;
+    gap: 10px;
+
+}
+
+.pigspan {
+    color: gray;
+    font-size: small;
+}
+.overeed {
+    position: relative;
+    display: flex;
+}
+
+.overeff {
+    position: absolute;
+    width: 400px;
+    height: 250px;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 19px;
+    margin-left: -50px;
+    padding: 10px 5px;
+    box-shadow: 5px 5px 5px 5px #C8CED1;
+    display: none ;
+}
+
+.overeed:hover .overeff {
+    display: block;
+}
+
+.inner {
+    display: flex;
+    height: 100%;
+
+}
+
+.one {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 45%;
+    /* border: 1px solid gray; */
+    margin-left: 15px;
+}
+
+.pig {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pigspan {
+    color: gray;
+    font-size: 15px;
+}
+
+.target {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.flex {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.flexspan {
+    color: gray;
+    font-size: 15px;
+}
+
+.two {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 55%;
+    /* border: 1px solid gray; */
+    margin-left: 15px;
+}
+
+.safe {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.safespan {
+    color: gray;
+    font-size: 15px;
+}
+
+.naira {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nairaspan {
+    color: gray;
+    font: 15px;
+
+}
+
+.house {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.housespan {
+    color: gray;
+    font: 15px;
+}
+

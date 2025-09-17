@@ -1,0 +1,256 @@
+.body {
+    margin: 0;
+    width: 100%;
+    height: 200vh;
+    overflow-x: hidden;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    background-color: white;
+    z-index: 100;
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: gray;
+    cursor: pointer;
+}
+.left span {
+    display: flex;
+    align-items: center;
+}
+.logo{
+    display: none;
+}
+.right{
+    display: flex;
+    gap: 15px;
+
+}
+.menu-container{
+    display: none;
+}
+.menu{
+    display: none;
+    cursor: pointer;
+}
+.blue-container{
+    width: 100%;
+    height: 80vh;
+    background-color: #0066f5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.first-three span{
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    animation: flow 0.5s ease forwards;
+    visibility: hidden;
+}
+.first-three span:nth-child(1){
+    animation: flow 0.5s ease forwards;
+    visibility: hidden;
+
+}
+.first-three span:nth-child(2){
+    animation: flow 0.5s ease forwards 0.5s;
+    visibility: hidden;
+
+}
+.first-three span:nth-child(3){
+    animation: flow 0.5s ease forwards 1s;
+    visibility: hidden;
+
+}
+
+
+.other-links span{
+    font-size: 16px;
+    display: block;
+    margin-bottom: 20px;
+    color: #80b3fa;
+    animation: flow 0.5s ease forwards 1s;
+    visibility: hidden;
+
+}
+.other-links span:nth-child(1){
+    animation: flow 0.5s ease forwards 2s;
+    visibility: hidden;
+
+}
+.other-links span:nth-child(2){
+    animation: flow 0.5s ease forwards 2.5s;
+    visibility: hidden;
+
+}
+.other-links span:nth-child(3){
+    animation: flow 0.5s ease forwards 3s;
+    visibility: hidden;
+
+}
+.other-links span:nth-child(4){
+    animation: flow 0.5s ease forwards 3.5s;
+    visibility: hidden;
+
+}
+.other-links{
+    margin-top: 40px;
+}
+.menu-container:hover .blue-container{
+    display: block;
+}
+.right button:first-child{
+    border: none;
+    color: #0066f5;
+    background-color: white;
+    padding: 10px 8px;
+    font-weight: bold;
+}
+.right button:last-child{
+    border: none;
+    background-color: #0066f5;
+    color: white;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.x{
+    display: flex;
+    justify-content: end;
+    margin-right: 30px;
+}
+.x:hover .blue-container{
+    display: none;
+}
+.container{
+    display: flex;
+    width: 100%;
+    height: 80vh;
+    background-color: white;
+}
+
+.right1 {
+    position: relative;
+}
+.right1 span {
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 40px;
+    color: #082552;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.like {
+    position: absolute;
+    margin-top: 450px;
+    margin-left: 40px;
+    font-size: 20px;
+    color: #082552;
+}
+.email {
+    position: absolute;
+    margin-top: 490px;
+    margin-left: 30px;
+    height: 30px;
+    width: 200px;
+    left: 10px;
+}
+.button {
+    position: absolute;
+    margin-top: 490px;
+    margin-left: 250px;
+    height: 35px;
+    width: 130px;
+    background-color: #0066F5;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    left: 20px;
+}
+.see {
+    position: absolute;
+    margin-top: 550px;
+    margin-left: 40px;
+    color: #A4A2A3;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+/* .container1 {
+    width: 100%;
+    height: 150vh;
+    background-color: white;
+    display: flex;
+} */
+.mother {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    /* color: red; */
+}
+.child1 {
+    width: 50%;
+    height: 100vh;
+}
+.child1 h1 {
+    font-size: 50px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #082552;
+}
+.child1 small {
+    font-weight: 400;
+    color: #082552;
+}
+.child1 span {
+    font-size: 20px;
+    color: #082552;
+}
+
+
+
+@keyframes flow {
+    from{
+        transform: translateY(20px);
+
+    }
+
+    to{
+        transform: translateY(0);
+        visibility: visible;
+
+    }
+    
+}
+@media (max-width:980px) {
+    .left, .right{
+        display: none;
+    }
+    .logo{
+        display: block;
+    }
+    .menu{
+        display: block;
+    }
+    .menu-container{
+        display: block;
+    }
+    
+}
